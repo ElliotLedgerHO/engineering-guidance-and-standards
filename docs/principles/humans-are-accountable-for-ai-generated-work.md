@@ -21,7 +21,7 @@ related:
           href: /standards/use-approved-tools-only/
 ---
 
-A named person or team is accountable for all work produced with artificial intelligence (AI). A tool, model or agent is never accountable, whatever share of the work it did.
+You are accountable for all work you produce with artificial intelligence (AI). A tool, model or agent is never accountable, whatever share of the work it did.
 
 If you use AI to write code, make a decision or produce an output, you own the result as if you had produced it without AI.
 
@@ -31,9 +31,9 @@ If you use AI to write code, make a decision or produce an output, you own the r
 
 The Home Office must be able to explain and stand behind its services and decisions. A tool, model or agent cannot take on that responsibility. Only a person or team can answer for a decision, fix a problem or own an outcome.
 
-AI tools quickly produce large amounts of well-presented output. Polished output can still be wrong, insecure or unfair. A named owner must therefore answer for checking the work and fixing problems.
+AI tools quickly produce large amounts of well-presented output. Polished output can still be wrong, insecure or unfair. You must be able to answer for the output.
 
-Accountability also helps teams use AI where it adds value. A named owner who understands the outcome and the cost is more likely to ask whether AI is the right tool for the task.
+Accountability also helps teams use AI where it adds value. If you understand the outcome and the cost, you are more likely to ask whether AI is the right tool for the task.
 
 ---
 
