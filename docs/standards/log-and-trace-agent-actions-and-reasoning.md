@@ -38,7 +38,7 @@ Tools must log agent actions and, where available, the agent's intermediate reas
 
 ### Agent logs MUST be available for review
 
-Teams must store logged data so that authorised people can review how agents are used. Review only works if reviewers can reach the logs.
+Teams must store agent logs so that authorised people can review how agents are used. Review only works if reviewers can reach the logs.
 
 ### Each agent MUST have its own identity
 
