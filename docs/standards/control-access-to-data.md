@@ -9,6 +9,12 @@ tags:
   - Artificial intelligence (AI)
   - Data
   - Security
+related:
+  sections:
+    - title: Related links
+      items:
+        - text: Use approved tools only
+          href: /standards/use-approved-tools-only/
 ---
 
 Teams must only make data available to a tool, service or integration when they have assessed and understood the risk, and the accountable data owner has explicitly approved the use. This applies to all tools and services, including artificial intelligence (AI) tools, models, agents and AI-enabled integrations. This standard also sets out the requirements that are specific to AI.
@@ -25,7 +31,7 @@ In this standard, "data" includes production and non-production data, documents,
 - [Teams MUST only use sensitive data with approved services](#teams-must-only-use-sensitive-data-with-approved-services)
 - [Teams MUST access data only through approved interfaces that limit and log access](#teams-must-access-data-only-through-approved-interfaces-that-limit-and-log-access)
 - [Teams MUST provide independent evidence of controls before approval](#teams-must-provide-independent-evidence-of-controls-before-approval)
-- [Approval MUST be reviewed when conditions change](#approval-must-be-reviewed-when-conditions-change)
+- [Approval MUST be proportionately reviewed when conditions change](#approval-must-be-proportionately-reviewed-when-conditions-change)
 
 ### Teams MUST assess data sensitivity and business impact before use
 
@@ -35,11 +41,11 @@ Before use, teams must complete a Business Impact Assessment. They must not trea
 
 ### Teams MUST assess threat and privacy risks before use
 
-Teams must assess each proposed use of data by a tool or service against credible threat scenarios. The scenarios must be specific to the tool, model, integration, environment and use case.
+Teams must create a risk decision document (RDD) to assess each proposed use of data by a tool or service against credible threat scenarios. The scenarios must be specific to the tool, model, integration, environment and use case.
 
-The threat assessment must consider, where relevant:
+The RDD must consider, where relevant:
 
-- unauthorised disclosure or exfiltration (data being copied out of the organisation's control)
+- unauthorised disclosure or exfiltration (data being accessed outside its agreed boundaries)
 - retrieval of information outside the user's authorised scope
 - retention by the service provider (for AI, the model provider as well)
 - leakage through logs, caches or telemetry
@@ -47,10 +53,10 @@ The threat assessment must consider, where relevant:
 - inference or re-identification
 - poisoning or manipulation of source data
 - insecure integrations, plugins or APIs
-- supply-chain and third-party compromise
+- supply chain and third-party compromise
 - failure to delete data in line with retention requirements
 
-For AI, the threat assessment must also consider, where relevant:
+For AI, the RDD must also consider, where relevant:
 
 - prompt injection, where an attacker hides instructions in an input to change what the AI does
 - indirect prompt injection, where the hidden instructions are in content the AI retrieves or reads
@@ -71,13 +77,13 @@ Where teams process personal data, or processing could materially affect individ
 - international transfers
 - mitigations
 
-Teams must complete the threat assessment and DPIA early enough to influence design. They must not produce them retrospectively to justify a decision already made.
+Teams must complete the RDD and DPIA early enough to influence design. They must not produce them retrospectively to justify a decision already made.
 
 ### The accountable data owner MUST approve use
 
 The accountable data owner must approve the use of the data for a specified tool or service and use case before teams enable access. For AI, the approval must name the AI tool, model and use case. The accountable data owner is the Information Asset Owner (IAO), the Senior Responsible Owner (SRO) or another formally delegated data owner.
 
-The approval must be based on a risk decision document. This document must let the data owner understand the nature, likelihood and impact of the residual risk they are accepting. Residual risk is the risk that remains after controls are applied. Teams must explain technical terms in the document, and must not reduce risk acceptance to a generic statement that the owner "accepts the risk".
+The approval must be based on the RDD. The RDD must let the data owner understand the nature, likelihood and impact of the residual risk they are accepting. Residual risk is the risk that remains after controls are applied. Teams must explain technical terms in the document, and must not reduce risk acceptance to a generic statement that the owner "accepts the risk".
 
 The approval applies only to the specific combination of:
 
@@ -111,7 +117,6 @@ The approval must confirm that:
 - tenant, customer and user data is appropriately segregated
 - access is authenticated, authorised and logged
 - contractual, data-protection and security obligations are met
-- processing stays within the conditions recorded in the Technology Register and in the data owner's approval, as set out in [the data owner approval requirement](#the-accountable-data-owner-must-approve-use)
 
 Teams must not assume that de-identification, redaction, anonymisation or pseudonymisation is effective. They need evidence that is proportionate to the re-identification and inference risk.
 
@@ -161,9 +166,9 @@ Teams must keep evidence with the approval record. Evidence must be current and 
 
 Where teams cannot obtain evidence, they must record this as a residual risk for the data owner to consider explicitly. They must not represent it as an implemented control.
 
-### Approval MUST be reviewed when conditions change
+### Approval MUST be proportionately reviewed when conditions change
 
-A data owner's approval must be reviewed whenever a material change occurs to the data, the tool or service, or the environment it covers. This keeps the approval based on the risk as it is now, not the risk when it was first given.
+Teams must review a data owner's approval proportionately whenever a material change occurs to the data, the tool or service, or the environment it covers. This keeps the approval based on the current risk.
 
 Material changes include:
 
@@ -174,7 +179,7 @@ Material changes include:
 - wider user access
 - a change to retention or service-improvement arrangements
 - a material security incident or control failure
-- a significant change to the threat assessment or DPIA
+- a significant change to the RDD or DPIA
 - expiry of an approval condition or review period
 - for AI, a new model or model family, a new MCP server, increased autonomy or a change to training arrangements
 
