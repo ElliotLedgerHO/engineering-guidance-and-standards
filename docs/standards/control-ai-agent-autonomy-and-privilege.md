@@ -19,7 +19,7 @@ related:
           href: /standards/control-access-to-data/
 ---
 
-Teams must give an artificial intelligence (AI) tool or agent only the access its task needs, and only as much autonomy as the potential impact of its actions allows. Agents must use scoped credentials without seeing them. A person must approve any action an agent takes that is hard to reverse, through a control the agent cannot bypass.
+Teams must give an artificial intelligence (AI) tool or agent only the access it needs, and only as much autonomy as the potential impact of its actions. Agents must use scoped credentials without seeing them. A person must approve any action an agent takes that is hard to reverse, through a control the agent cannot bypass.
 
 An approval mode sets what an agent can do without asking a person first. An environment's reach is how far an agent's actions can affect other systems and data. This standard applies to all AI agents that teams build, configure or use.
 
