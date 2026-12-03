@@ -15,6 +15,12 @@ related:
       items:
         - text: Use approved tools only
           href: /standards/use-approved-tools-only/
+        - text: Control AI agent autonomy and privilege
+          href: /standards/control-ai-agent-autonomy-and-privilege/
+        - text: Log and trace agent actions and reasoning
+          href: /standards/log-and-trace-agent-actions-and-reasoning/
+        - text: Zero trust
+          href: /principles/zero-trust/
 ---
 
 Teams must only make data available to a tool, service or integration when they have assessed and understood the risk, and the accountable data owner has explicitly approved the use. This applies to all tools and services, including artificial intelligence (AI) tools, models, agents and AI-enabled integrations. This standard also sets out the requirements that are specific to AI.

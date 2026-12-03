@@ -20,6 +20,8 @@ related:
           href: /standards/use-approved-tools-only/
         - text: Control AI agent autonomy and privilege
           href: /standards/control-ai-agent-autonomy-and-privilege/
+        - text: Log and trace agent actions and reasoning
+          href: /standards/log-and-trace-agent-actions-and-reasoning/
 ---
 
 Teams must record a named owner for every artificial intelligence (AI) system they build, configure or use. The owner is accountable for what the system does and what it costs.

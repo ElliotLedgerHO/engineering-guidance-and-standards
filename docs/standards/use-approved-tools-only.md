@@ -9,6 +9,18 @@ tags:
   - Artificial intelligence (AI)
   - Secure development
   - Ways of working
+related:
+  sections:
+    - title: Related links
+      items:
+        - text: Control access to data
+          href: /standards/control-access-to-data/
+        - text: Control AI agent autonomy and privilege
+          href: /standards/control-ai-agent-autonomy-and-privilege/
+        - text: Name an owner for every AI system
+          href: /standards/name-an-owner-for-every-ai-system/
+        - text: Humans are accountable for AI-generated work
+          href: /principles/humans-are-accountable-for-ai-generated-work/
 ---
 
 Teams only use tools that are approved for the use case. A tool is any software, platform or service that teams use to build, run or support a product or service, including artificial intelligence (AI) tools, models and extensions.

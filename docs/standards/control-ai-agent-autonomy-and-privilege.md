@@ -17,6 +17,12 @@ related:
           href: /standards/use-approved-tools-only/
         - text: Control access to data
           href: /standards/control-access-to-data/
+        - text: Name an owner for every AI system
+          href: /standards/name-an-owner-for-every-ai-system/
+        - text: Log and trace agent actions and reasoning
+          href: /standards/log-and-trace-agent-actions-and-reasoning/
+        - text: Managing secrets
+          href: /standards/managing-secrets/
 ---
 
 Teams must give an artificial intelligence (AI) tool or agent only the access it needs, and only as much autonomy as the potential impact of its actions. Agents must use scoped credentials without seeing them. A person must approve any action an agent takes that is hard to reverse, through a control the agent cannot bypass.

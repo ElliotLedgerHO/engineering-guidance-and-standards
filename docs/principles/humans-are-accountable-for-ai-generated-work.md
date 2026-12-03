@@ -19,6 +19,10 @@ related:
           href: /standards/name-an-owner-for-every-ai-system/
         - text: Use approved tools only
           href: /standards/use-approved-tools-only/
+        - text: Control AI agent autonomy and privilege
+          href: /standards/control-ai-agent-autonomy-and-privilege/
+        - text: Log and trace agent actions and reasoning
+          href: /standards/log-and-trace-agent-actions-and-reasoning/
 ---
 
 You are accountable for all work you produce with artificial intelligence (AI). A tool, model or agent is never accountable, whatever share of the work it did.

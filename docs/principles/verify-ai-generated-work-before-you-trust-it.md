@@ -19,6 +19,8 @@ related:
           href: /standards/name-an-owner-for-every-ai-system/
         - text: Code reviews
           href: /patterns/code-reviews/
+        - text: Quality assurance and testing
+          href: /principles/quality-assurance-and-testing/
 ---
 
 You should base your trust in work produced with artificial intelligence (AI) on evidence. Verify AI-generated work independently, and use deterministic, repeatable checks wherever you can.

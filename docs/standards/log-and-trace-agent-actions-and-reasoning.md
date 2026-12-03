@@ -17,6 +17,12 @@ related:
           href: /standards/use-approved-tools-only/
         - text: Control AI agent autonomy and privilege
           href: /standards/control-ai-agent-autonomy-and-privilege/
+        - text: Control access to data
+          href: /standards/control-access-to-data/
+        - text: Name an owner for every AI system
+          href: /standards/name-an-owner-for-every-ai-system/
+        - text: Securing application logging
+          href: /patterns/securing-application-logging/
 ---
 
 Tools must record every action an artificial intelligence (AI) agent takes, and the reasoning behind it. Each run must log which agent acted and what triggered it. Teams must store the logs centrally and keep them available for review.
