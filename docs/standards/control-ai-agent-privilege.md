@@ -1,7 +1,7 @@
 ---
 layout: standard
 order: 1
-title: Control AI agent autonomy and privilege
+title: Control AI agent privilege
 date: 2026-11-23
 id: SEGAS-00022
 tags:
@@ -25,7 +25,7 @@ related:
           href: /standards/managing-secrets/
 ---
 
-Teams must give an artificial intelligence (AI) tool or agent only the access it needs, and only as much autonomy as the potential impact of its actions. Agents must use scoped credentials without seeing them. A person must approve any action an agent takes that is hard to reverse, through a control the agent cannot bypass.
+Teams must give an artificial intelligence (AI) tool or agent only the access it needs, for only as long as it needs it. Agents must use scoped credentials without seeing them. Agents must only use approved tools and delegate to approved agents. A person must approve any action an agent takes that is hard to reverse, through a control the agent cannot bypass.
 
 This standard applies to all AI agents that teams build, configure or use.
 

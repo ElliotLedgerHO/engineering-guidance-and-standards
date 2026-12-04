@@ -15,8 +15,8 @@ related:
       items:
         - text: Control access to data
           href: /standards/control-access-to-data/
-        - text: Control AI agent autonomy and privilege
-          href: /standards/control-ai-agent-autonomy-and-privilege/
+        - text: Control AI agent privilege
+          href: /standards/control-ai-agent-privilege/
         - text: Take ownership of every AI system
           href: /standards/take-ownership-of-every-ai-system/
         - text: Humans are accountable for AI-generated work

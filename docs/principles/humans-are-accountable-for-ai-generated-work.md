@@ -19,8 +19,8 @@ related:
           href: /standards/take-ownership-of-every-ai-system/
         - text: Use approved tools only
           href: /standards/use-approved-tools-only/
-        - text: Control AI agent autonomy and privilege
-          href: /standards/control-ai-agent-autonomy-and-privilege/
+        - text: Control AI agent privilege
+          href: /standards/control-ai-agent-privilege/
         - text: Log and trace agent actions and reasoning
           href: /standards/log-and-trace-agent-actions-and-reasoning/
 ---
