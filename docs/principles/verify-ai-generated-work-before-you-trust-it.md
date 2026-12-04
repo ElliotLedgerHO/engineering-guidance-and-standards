@@ -15,8 +15,8 @@ related:
           href: /principles/humans-are-accountable-for-ai-generated-work/
         - text: Hold AI-generated work to existing standards
           href: /standards/hold-ai-generated-work-to-existing-standards/
-        - text: Name an owner for every AI system
-          href: /standards/name-an-owner-for-every-ai-system/
+        - text: Take ownership of every AI system
+          href: /standards/take-ownership-of-every-ai-system/
         - text: Code reviews
           href: /patterns/code-reviews/
         - text: Quality assurance and testing
@@ -47,7 +47,7 @@ To apply this principle, you should:
 
 - have a person or agent other than the author review each AI-generated change against agreed criteria before it progresses, as set out in [Hold AI-generated work to existing standards](/standards/hold-ai-generated-work-to-existing-standards/)
 - run deterministic checks, such as quality gates, on AI-generated work before review
-- evaluate and test skills, including prompt evaluation, before you share them with other teams, as set out in [Name an owner for every AI system](/standards/name-an-owner-for-every-ai-system/)
+- evaluate and test skills, including prompt evaluation, before you share them with other teams, as set out in [Take ownership of every AI system](/standards/take-ownership-of-every-ai-system/)
 - measure trust in AI output with its own metrics, such as the rate at which reviewers reject or change suggestions
 - keep trust metrics separate from metrics that track adoption and use of AI tools
 

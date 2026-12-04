@@ -15,8 +15,8 @@ related:
           href: /principles/verify-ai-generated-work-before-you-trust-it/
         - text: Hold AI-generated work to existing standards
           href: /standards/hold-ai-generated-work-to-existing-standards/
-        - text: Name an owner for every AI system
-          href: /standards/name-an-owner-for-every-ai-system/
+        - text: Take ownership of every AI system
+          href: /standards/take-ownership-of-every-ai-system/
         - text: Use approved tools only
           href: /standards/use-approved-tools-only/
         - text: Control AI agent autonomy and privilege
@@ -46,7 +46,7 @@ Accountability also helps teams use AI where it adds value. If you understand th
 To apply this principle, you should:
 
 - hold AI-generated work to the same standards and quality bar as any other work, as set out in [Hold AI-generated work to existing standards](/standards/hold-ai-generated-work-to-existing-standards/)
-- record a named owner for every AI system you use or build, as set out in [Name an owner for every AI system](/standards/name-an-owner-for-every-ai-system/)
+- record a named owner for every AI system you use or build, as set out in [Take ownership of every AI system](/standards/take-ownership-of-every-ai-system/)
 - tell the people affected by a decision or output what role AI played in producing it, for example in a pull request description or in service documentation
 - use AI only where the use is fair, avoids harm and gives a real benefit compared with its effort and cost
 

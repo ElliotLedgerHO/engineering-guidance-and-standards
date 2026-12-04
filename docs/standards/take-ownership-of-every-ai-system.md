@@ -1,7 +1,7 @@
 ---
 layout: standard
 order: 1
-title: Name an owner for every AI system
+title: Take ownership of every AI system
 date: 2026-11-24
 id: SEGAS-00025
 tags:

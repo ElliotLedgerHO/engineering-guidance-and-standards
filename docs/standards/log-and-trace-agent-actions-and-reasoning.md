@@ -19,8 +19,8 @@ related:
           href: /standards/control-ai-agent-autonomy-and-privilege/
         - text: Control access to data
           href: /standards/control-access-to-data/
-        - text: Name an owner for every AI system
-          href: /standards/name-an-owner-for-every-ai-system/
+        - text: Take ownership of every AI system
+          href: /standards/take-ownership-of-every-ai-system/
         - text: Securing application logging
           href: /patterns/securing-application-logging/
 ---
